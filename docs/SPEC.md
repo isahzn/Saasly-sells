@@ -4,6 +4,8 @@ Status: **downstream reference** (superseded as the v1 definition on 2026-12-02)
 
 > The v2 plan (`SallySells_30Day_Plan.html`, mirrored in `docs/PLAN.md`) makes the first milestone an audio-capture proof: both sides of a real call reach the laptop, speakers can be labelled, and one useful suggestion can be returned with measurable latency. This cockpit spec now describes the downstream app shell, not the first build. Do not build it until the audio go/no-go passes.
 
+**Prototype surfaces (2026-12-02).** The approved v1 interface is split in two: `/` is the call room (transcript, what-to-say rail, transport) and `/lab` is the audio test bench (channels, meters, transcript, record, go/no-go report). Both ship light and dark themes from one token layer in `app/globals.css`. The visual rules below still apply to the chrome: hairlines and mono labels, no sidebar, no gradients, no glows. The exceptions are functional and approved by the user — the transcript is a chat of rounded bubbles (blue `#0A6CDF` for the user's lines, green tint for the other side, 18px), and the cue rail is three raised surface tabs at 22px semibold.
+
 ## Assumptions (correct these before build)
 
 The product brief has not been supplied. This spec makes the smallest set of decisions that produces a recordable prototype:

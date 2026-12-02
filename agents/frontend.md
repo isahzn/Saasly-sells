@@ -12,14 +12,15 @@ agencies who do their own outbound. Read this before writing a component.
 
 ## The gate
 
-There is no app code in this repo. Do not scaffold until the human confirms the scope in
-`agents-meet.md`. Two candidates, only one is next:
+The gate is open (2026-12-02). The approved prototype has two surfaces:
 
-1. **Audio-capture test UI** — input/channel display, level meters, live transcript,
-   record start/stop, local playback, go/no-go report. This matches the plan's Days 1–5 gate.
-2. **Landing page + waitlist** — Phase B, after the prototype and first tester cohort.
+1. **Call room (`/`)** — transcript, what-to-say rail, transport. Layout built with fixture
+   data; audio and speech are not wired yet.
+2. **Audio test (`/lab`)** — input/channel display, level meters, live transcript, record
+   start/stop, local playback, go/no-go report. This is the plan's Days 1–5 gate and the next
+   build.
 
-Building #2 first contradicts the plan. Confirm before you start.
+The landing page + waitlist stay Phase B, after the prototype and first tester cohort.
 
 ## Stack
 
@@ -37,7 +38,12 @@ Building #2 first contradicts the plan. Confirm before you start.
 - Alternating light and dark sections. No third palette.
 - The only real brand asset is `brand/logo-original.png`. Do not invent testimonials, logos,
   metrics, screenshots, or "trusted by" rows.
-- Motion is functional: level meters, recording state, transcript flow. No decorative loops.
+- Transcript is a chat, not a wall of text (user request, 2026-12-02): the user's lines are
+  blue bubbles on the right, the other person's are green-tinted bubbles on the left, 19px.
+  Cue lines are 20px semibold. Speaker colour plus alignment has to do the work, so a glance
+  is enough mid-call.
+- Motion is functional: level meters, recording state, transcript flow, the new-message
+  pop-in, and the Record button's pulse. No decorative loops beyond those.
 
 ## Build rules
 

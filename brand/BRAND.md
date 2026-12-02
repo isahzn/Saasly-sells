@@ -23,7 +23,9 @@ Salvaged from the motion package. Motion references, audio, and style-bible mate
 | Electric green | `#5FF90B` | Accent, check mark, key moments only |
 
 - Green is an accent, not a background. Keep it rare and loud — roughly 15% of any composition or less.
-- No secondary accent colors were defined. Do not introduce one without approval.
+- **Speaker colours (approved 2026-12-02, user request).** The call transcript is a chat, and the two sides are told apart by colour, not labels alone: the user's own lines are **blue `#0A6CDF` with white text**, right-aligned; the other person's lines are a **green tint** — `#E6FBD6` with black text in light mode, `#182A0F` with off-white text in dark — left-aligned. Blue is the only secondary colour permitted, and only as a message-bubble fill with white text. No other secondary accent exists; do not introduce one without approval.
+- The prototype app ships **light and dark** with equal weight (2026-12-02): page `#FFFFFF` / `#0A0A0A`, ink `#0A0A0A` / `#F4F4F2`, muted `#6B6B6B` / `#8C8C8C`, hairline `#E2E2DE` / `#242424`. Electric green is a fill behind black type, a 2px marker, or a 5px live dot — never small green text on a light surface, where it fails contrast.
+- **Radii:** chrome stays tight (6px controls, 10px primary button, 12px cue tabs). Message bubbles are the deliberate exception at 18px with a 6px tail on the sender's side — they are read as messages, not as panels.
 
 ## Typography
 

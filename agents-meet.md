@@ -13,7 +13,7 @@ guaranteed to see each other's work.
 | Agent | Runs on | Lane | Status |
 | --- | --- | --- | --- |
 | `buffy` | Local, Freebuff on Windows | Plan, docs, handoff, repo hygiene | Active |
-| `cloud-frontend` | Cloud | Frontend implementation | **Not prompted yet** — no work started |
+| `cloud-frontend` | Cloud | Frontend implementation | Active — shell and call room built
 
 Add a row when a new agent joins. Do not remove rows for agents that are paused.
 
@@ -41,15 +41,16 @@ Rules that are not negotiable:
 
 ## Current State
 
-- **Phase:** pre-build. No app code in the repo.
+- **Phase:** prototype build. The app exists; the audio test bench is next.
 - **Canonical plan:** `SallySells_30Day_Plan.html` (v2, 02 Dec 2026). `docs/PLAN.md` mirrors
   it; if they disagree, the HTML wins.
 - **Repo:** `https://github.com/isahzn/Sally-sells` — branch `main`, docs pushed, working
   tree clean at the time of writing.
-- **Frontend:** not started. The cloud agent has not been prompted.
+- **Frontend:** shell, token layer, light/dark themes and the call-room layout are built on
+  `freebuff/81fae741b9a2dc0029cc6d6e`. `/lab` (audio test) is a placeholder.
 - **Next gate:** the Days 1–5 audio-capture proof (both sides of a real phone call reach the
   laptop, usable levels, transcript, speaker-separation answer).
-- **Last updated:** 2026-12-02 by `buffy` (role briefs added under `agents/`).
+- **Last updated:** 2026-12-02 by `buffy` (prototype shell and call room built).
 
 ## Lanes
 
@@ -115,6 +116,32 @@ agent that reads the repo.
 
 **Next:** answer the open questions below, then `cloud-frontend` can start.
 
+### 2026-12-02 · buffy · working
+
+**Did:** Built the prototype shell and the call-room layout on
+`freebuff/81fae741b9a2dc0029cc6d6e`: Next.js 15.5 App Router + TypeScript + Tailwind v4,
+the light/dark token layer (`app/globals.css`), `components/AppShell.tsx`,
+`components/call/{Transcript,CueRail,TransportBar}.tsx`, `app/page.tsx`, `app/lab/page.tsx`
+(placeholder), `lib/fixtures.ts`. Cropped the brand master to `public/logo.png`.
+
+**Found:**
+
+- The user approved a two-surface prototype: calls at `/`, audio tests at `/lab`. They also
+  rejected the ChatGPT mockup's styling — no sidebar, no faux nav tabs, no avatar chips, no
+  glowing cards, no gradient blobs, no invented logo — and asked for light and dark themes.
+- Layout rules that made it read as a tool rather than a dashboard: hairline rows instead of
+  chat bubbles, a mono speaker/time gutter, transcript at 16px/1.7 capped at 66ch, mono
+  uppercase section labels, one green primary action.
+- `brand/logo-original.png` has ~15% empty padding and a drop shadow baked in; at 24px the
+  mark was unreadable. `public/logo.png` is a 256px crop of the tile, rounded via mask.
+- `docs/v1-mockup.html` stays rejected; the new call room is the only approved visual.
+
+**Need:** the human to review the light/dark screenshots and confirm the transcript rhythm
+before the rail and transport get wired.
+
+**Next:** build the `/lab` audio test bench (channels, meters, transcript, record, go/no-go
+report), then wire the call room's audio and speech.
+
 ---
 
 ## Open questions for the human
@@ -128,3 +155,69 @@ agent that reads the repo.
    that reads this file?
 4. **Audio path.** Which phone, laptop, call app, and connection (USB or Bluetooth) will the
    first test use? Unanswered, and it blocks the first milestone.
+
+---
+
+### 2026-12-02 — Standalone HTML export + dev-server outage
+
+- The human could not read the dev-server preview comfortably in the Freebuff browser panel,
+  so `public/prototype.html` is now the review surface: one self-contained file (inline CSS,
+  base64 logo, Google-hosted Geist with a system fallback, inline theme/surface/waveform
+  script), covering the call room and the audio-test placeholder in both themes. It is a
+  hand-maintained mirror — nothing generates it, so it has to be updated in the same pass as
+  any UI change.
+- `/` and `/lab` had been returning 500 with a React Client Manifest error
+  (`segment-explorer-node.js#SegmentViewNode`) and `__webpack_modules__[moduleId] is not a
+  function`. That was a stale `.next` cache from archiving, not code. Deleting `.next` and
+  restarting fixed it; both routes are 200 again.
+
+**Need:** the human to open `public/prototype.html` directly and confirm the transcript reads
+well on their own screen, in both themes.
+
+**Next:** the `/lab` audio test bench, then wiring the call room's capture and speech.
+
+
+### 2026-12-02 · cloud-frontend · done
+
+**Did:** Reworked the call room's reading surface after the human's review
+(`app/globals.css`, `components/call/{Transcript,CueRail,TransportBar}.tsx`, `app/page.tsx`,
+mirrored in `public/prototype.html`):
+
+- The transcript is now a chat. The user's lines are blue `#0A6CDF` bubbles with white text,
+  right-aligned; the other person's are green-tinted bubbles (`#E6FBD6` / `#182A0F`) with theme
+  ink, left-aligned. 19px/1.45, 18px radius, 6px tail on the sender's side, staggered pop-in.
+  The live bubble keeps the 5px accent marker and adds a 1.5px accent ring.
+- "What to say" cue lines went from 16px regular to 20px semibold inside 12px surface tabs;
+  the rail widened 360 → 380px.
+- Record went from 36px to 52px with a pulsing dot and a 10px halo ring; transport bar 80px.
+- The app transcript now scrolls to the newest turn on mount, matching the HTML mirror.
+
+**Found:** The human's complaint was legibility, not layout: book-style hairline rows were too
+quiet to read while talking, and they wanted sender identity to be obvious at a glance. This
+supersedes three earlier rules — 16px/1.7 transcript, 66ch measure, 6px radius max, and
+"hairline rules, never cards". `brand/BRAND.md` and `docs/SPEC.md` now record the exception
+rather than contradicting the build. `#0A6CDF` is the only approved secondary colour.
+
+Also: running `npm run build` while `next dev` is live leaves the dev server 500ing until it
+is restarted — the build replaces `.next` under the running server.
+
+**Need:** the human to open `public/prototype.html` and confirm the blue/green split and the
+bigger cue text read well on their own screen, in both themes.
+
+**Next:** the `/lab` audio test bench, then wiring the call room's capture and speech.
+
+### 2026-12-02 · cloud-frontend · done
+
+**Did:** Tuned the type sizes one notch at the human's request, then pushed the branch to
+`main`: cue lines 20 → 22px (`components/call/CueRail.tsx`, `public/prototype.html`),
+transcript bubbles 19 → 18px (`components/call/Transcript.tsx`, `public/prototype.html`).
+The cue now outweighs the transcript by 4px, which is the intended hierarchy: what to say is
+the thing being read mid-call.
+
+**Found:** The cue rail is the fixed 380px column, so the larger cue text wraps to more lines
+there; the transcript gave up a pixel, not its measure. Nothing else in the token layer
+changed.
+
+**Need:** nothing. Pending feedback on how the sizes feel on a real screen.
+
+**Next:** the `/lab` audio test bench.
