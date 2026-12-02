@@ -63,6 +63,7 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 | `brand/BRAND.md` | Brand source of truth | Logo, palette, type, accent rules |
 | `brand/logo-original.png` | Logo master, 1254×1254 | Only real brand asset |
 | `brand/logo-traced-paths.json` | Approximate vector paths | Reference only; retrace before production |
+| `agents-meet.md` | Agent noticeboard | Shared protocol, current state, and thread for every agent; update it after changes |
 | `.gitignore` | Ignore rules | `tmp/`, `node_modules/`, env files |
 | `~/.buffy/MEMORY.md` | Cross-chat memory index | Preferences and durable decisions |
 | `~/.buffy/projects/sally-sells.md` | Project memory | v2 state, open work, and the no-unrequested-scaffold lesson |
@@ -134,6 +135,7 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 | Landing page after the prototype | Landing page first | The page needs something real to describe |
 | Publish the docs to the GitHub repo | Keep the project local | The user asked to connect and push; the new repo was empty, so this publishes the plan and handoff |
 | No AI attribution in commits | "Generated with Codebuff" footer, Co-Authored-By trailers | The user asked for no credit lines on commits |
+| Hand-written role briefs over `claude-code-templates` | The 17-agent `npx` install | That CLI writes `.claude/agents/`, which Freebuff never loads; role files here are project-specific and versioned |
 
 ## Pending Work
 
@@ -151,6 +153,7 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 ### Blockers/Open Questions
 
 - [ ] **Explicit approval to build the audio test.** No app code until the user asks.
+- [ ] Which frontend the cloud agent builds (audio-capture UI vs landing page + waitlist) and whether it is cleared to start. The open questions are logged in `agents-meet.md`.
 - [ ] Which phone, laptop, call app, and connection to test first. Needs a real device test.
 - [ ] Can the laptop receive both sides on separate channels, or only a mixed mic signal?
 - [ ] Which ASR and LLM providers to use; expected latency and monthly cost; where keys live.
