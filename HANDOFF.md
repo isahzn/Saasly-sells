@@ -30,13 +30,13 @@
 - Created: 2026-11-29
 - Last updated: 2026-12-02
 - Project: `C:/Users/Dell/OneDrive/Pictures/Desktop/Sally sells`
-- Branch: `main` (no commits yet); `origin` connected to `https://github.com/isahzn/Sally-sells.git`
+- Branch: `main` at `eb89526`, tracking `origin/main` on `https://github.com/isahzn/Sally-sells.git` (pushed 2026-12-02)
 
 ## Current State Summary
 
 Sally Sells is pre-build. The v2 product-first plan is canonical: `SallySells_30Day_Plan.html` (open it in a browser), mirrored in `docs/PLAN.md`. It replaces the earlier recordable-cockpit-first definition of v1. The first milestone is the Days 1–5 audio-capture proof: both sides of a real phone call reach the laptop, with usable levels, a transcript, and a clear answer on speaker separation. The cockpit in `docs/SPEC.md` is now a downstream shell and must not be built before the audio go/no-go.
 
-No app code exists. An unrequested Next.js scaffold was created and then removed on 2026-12-02; do not scaffold or add app code without an explicit user request. The folder is now a git repository on `main` with `origin` connected to the empty GitHub repo; nothing is committed or pushed yet. The landing page + waitlist follow the prototype and first tester cohort, then marketing. `docs/MARKETING.md` is a later-phase acquisition plan, not the first 30 days.
+No app code exists. An unrequested Next.js scaffold was created and then removed on 2026-12-02; do not scaffold or add app code without an explicit user request. The folder is a git repository on `main`; the docs are committed (`eb89526`) and pushed to the GitHub repo, which the user deleted and recreated empty before this push. The landing page + waitlist follow the prototype and first tester cohort, then marketing. `docs/MARKETING.md` is a later-phase acquisition plan, not the first 30 days.
 
 ## Codebase Understanding
 
@@ -132,7 +132,8 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 | No invented proof | Fake testimonials, logos, metrics, screenshots | Only the logo is real |
 | Consent gate | Assume implied permission | Recording and publishing are separate permissions |
 | Landing page after the prototype | Landing page first | The page needs something real to describe |
-| Connect to the GitHub repo | Keep the project local; push immediately | The user asked to connect it; the remote is empty, so no publishing happens until approved |
+| Publish the docs to the GitHub repo | Keep the project local | The user asked to connect and push; the new repo was empty, so this publishes the plan and handoff |
+| No AI attribution in commits | "Generated with Codebuff" footer, Co-Authored-By trailers | The user asked for no credit lines on commits |
 
 ## Pending Work
 
@@ -158,7 +159,7 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 - [ ] Visual direction for the cockpit after the audio gate: the old mock is rejected; no replacement yet.
 - [ ] Wordmark styling and domain, needed for the later landing page.
 - [ ] Waitlist provider and subscriber offer, needed for the later page.
-- [ ] Git is connected to the empty remote, but nothing is committed or pushed. Confirm whether to commit/push the docs and whether the repo is public before publishing internal plans.
+- [x] Pushed the docs to the recreated GitHub repo: `main` tracks `origin/main` at `eb89526`.
 
 ### Deferred Items
 
@@ -184,7 +185,8 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 - `docs/v1-mockup.html` was rejected; do not use it as a design reference.
 - The motion package in `tmp/` is rejected; do not use it as a design reference.
 - The project path contains spaces; quote paths in shell commands.
-- The folder is a git repository on `main` with `origin` connected to the empty GitHub repo. There are no commits and nothing has been pushed. Do not push without asking.
+- The folder is a git repository on `main`, tracking `origin/main`; the docs are published at `eb89526`. Do not push unrelated work without asking.
+- Commit messages carry no AI attribution: no "Generated with Codebuff" footer and no Co-Authored-By trailer.
 - Always rewrite this handoff when a change is made or planned.
 
 ### Assumptions Made
@@ -205,7 +207,7 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 - A browser cannot capture a carrier phone call directly; phone audio must be routed into the laptop.
 - Speaker separation is unproven. Test channels and diarization before claiming labels work.
 - The 30-day target is aggressive; the go/no-go and kill criteria matter more than the calendar.
-- The GitHub remote is empty and no initial commit exists. Check repo visibility before pushing internal plans or the handoff.
+- The GitHub repo is public unless the user says otherwise; it now contains the plan and handoff.
 - `tmp/` is gitignored and contains a 13 MB rejected package.
 
 ## Environment State
@@ -225,7 +227,7 @@ The intended product path is phone connected to the laptop by USB or Bluetooth, 
 ### Active Processes
 
 - None. No dev server, watcher, database, or background worker is running.
-- Local git repo on `main` with `origin` connected; remote is empty, no commits yet.
+- Local git repo on `main` at `eb89526`, tracking `origin/main`; working tree clean.
 
 ### Environment Variables
 

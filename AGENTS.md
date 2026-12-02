@@ -53,4 +53,5 @@ Always rewrite `HANDOFF.md` whenever a change is made or planned — before fini
 ## Rules
 
 - `tmp/motion-package/` is rejected material; do not use it as a design reference.
+- Commit messages carry no AI attribution: no "Generated with Codebuff" footer, no `Co-Authored-By` trailer.
 - Keep this file short; put deep detail in `docs/`.
