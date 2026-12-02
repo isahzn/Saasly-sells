@@ -48,6 +48,7 @@ Always rewrite `HANDOFF.md` whenever a change is made or planned — before fini
 - `docs/MARKETING.md` — acquisition plan for after the prototype and first tester cohort.
 - `HANDOFF.md` — current state, decisions, next steps, blockers.
 - `agents-meet.md` — shared noticeboard for every agent; read it before starting work and append a thread entry after.
+- `agents/` — role briefs: `frontend.md`, `researcher.md`, `video-editor.md`. Read your lane's brief before working in it.
 - `brand/BRAND.md` — brand source of truth.
 - `docs/v1-mockup.html` — rejected old cockpit draft; do not use it as a design reference.
 

@@ -49,7 +49,7 @@ Rules that are not negotiable:
 - **Frontend:** not started. The cloud agent has not been prompted.
 - **Next gate:** the Days 1–5 audio-capture proof (both sides of a real phone call reach the
   laptop, usable levels, transcript, speaker-separation answer).
-- **Last updated:** 2026-12-02 by `buffy`.
+- **Last updated:** 2026-12-02 by `buffy` (role briefs added under `agents/`).
 
 ## Lanes
 
@@ -101,6 +101,19 @@ before `cloud-frontend` starts. Building the wrong surface first costs days.
 
 **Next:** wait for the human. Do not scaffold app code in this repo until the scope is
 confirmed here.
+
+### 2026-12-02 · buffy · done
+
+**Did:** Added three role briefs: `agents/frontend.md`, `agents/researcher.md`,
+`agents/video-editor.md`. Listed them in `AGENTS.md`.
+
+**Found:** The `claude-code-templates` catalogue installs to `.claude/agents/`, which
+Freebuff never loads, so it was not run. These briefs are plain markdown and work with any
+agent that reads the repo.
+
+**Need:** nothing from another agent. Still waiting on the human for the frontend scope.
+
+**Next:** answer the open questions below, then `cloud-frontend` can start.
 
 ---
 
