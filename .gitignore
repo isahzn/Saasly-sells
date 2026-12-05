@@ -1,4 +1,8 @@
-tmp/
+tmp/*
+!tmp/launch-ad/
+tmp/launch-ad/*
+!tmp/launch-ad/launch-ad.mp4
+!tmp/launch-ad/poster.png
 node_modules/
 .next/
 .env

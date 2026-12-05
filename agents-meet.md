@@ -221,3 +221,38 @@ changed.
 **Need:** nothing. Pending feedback on how the sizes feel on a real screen.
 
 **Next:** the `/lab` audio test bench.
+
+### 2026-12-05 · buffy · done
+
+**Did:** Built a 10 s concept launch ad to the attached "Bold Flat Kinetic" style guide, kept
+entirely in gitignored `tmp/launch-ad/`: `render.py` (single `render(t)`, Pillow at 2× and
+downscaled), `music.py` (synthesised 112 BPM bed), 300 frames, `launch-ad.mp4`
+(1280×720, 30 fps, 10.00 s, H.264 + AAC), `poster.png`, and a README with the beat map.
+
+**Found:** No ffmpeg, browser, system fonts or root on this VM. The render path is a local
+venv (Pillow + imageio-ffmpeg, which bundles a static ffmpeg) with Nunito and Geist TTFs
+downloaded into `tmp/launch-ad/assets/`. The ad's phone screen is `lib/fixtures.ts` copy,
+not a recorded session: under `docs/PLAN.md` §6 it has to be labelled a concept ad if it is
+ever published, and it is not proof of the audio path or the AI loop.
+
+**Need:** the human's verdict on the cut, and whether they want a 9:16 version cut
+separately (the style guide says cut vertical separately, never crop the 16:9).
+
+**Next:** back to the real gate — the `/lab` audio test bench and the first
+phone-to-laptop capture test.
+
+### 2026-12-05 · buffy · done
+
+**Did:** Tracked the launch ad's two deliverables so they can be pulled from GitHub —
+`tmp/launch-ad/launch-ad.mp4` and `tmp/launch-ad/poster.png`. `.gitignore` now ignores
+`tmp/*` and re-includes `tmp/launch-ad/` plus those two files, so the renderer, music script,
+fonts, venv and review stills stay local.
+
+**Found:** A bare `!tmp/launch-ad/launch-ad.mp4` does nothing while the parent `tmp/`
+directory is ignored; the exception needs `!tmp/launch-ad/` unignored first, then
+`tmp/launch-ad/*`, then the two `!` lines. A 870 KB mp4 is small enough to keep in Git; the
+venv next to it is not.
+
+**Need:** nothing.
+
+**Next:** unchanged — the `/lab` audio test bench, then the first phone-to-laptop capture.

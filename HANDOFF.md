@@ -14,8 +14,8 @@
 
 ## Session Metadata
 
-- Last updated: 2026-12-02
-- Branch: `freebuff/81fae741b9a2dc0029cc6d6e` (cloud workspace); project `main` tracks `origin/main`
+- Last updated: 2026-12-05
+- Branch: `freebuff/1d37386fd5227606a3534017` (cloud workspace); project `main` tracks `origin/main`
 - Stack: Next.js 15.5 App Router, TypeScript (strict), Tailwind v4, Geist Sans + Geist Mono via `next/font`
 
 ## Current State Summary
@@ -118,6 +118,17 @@ and nothing to install — double-clicking it works.
   fresh machine runs `npx playwright install chromium` first. The practical verification path
   is the full Cloud browser on the dev-server hostname, not local Playwright, because the VM
   lacks the Chromium shared libraries.
+- Made a 10 s launch ad in the attached "Bold Flat Kinetic" style, entirely in `tmp/`:
+  `tmp/launch-ad/` holds `render.py` (one `render(t)`, Pillow at 2x then downscale),
+  `music.py` (synthesised 112 BPM bed), 300 frames, and `launch-ad.mp4` (1280×720, 30 fps,
+  10.00 s, H.264 + AAC). Beat-synced cuts: mascot drop → hook → Listen/Coach/Reply → icon +
+  name → phone hero → stat wipe → UI card → sign-off. `tmp/` is gitignored except for
+  `launch-ad.mp4` and `poster.png`, which are tracked so the cut can be pulled from GitHub;
+  the renderer, music script, fonts, venv and stills stay local. The ad is still an
+  experiment, not a shipped asset; the phone screen uses `lib/fixtures.ts` copy and must be
+  labelled a concept if it is ever published. The VM has no ffmpeg, browser, fonts or root,
+  so the renderer runs from `tmp/launch-ad/.venv` (Pillow + imageio-ffmpeg, which bundles
+  ffmpeg) with Nunito/Geist TTFs under `tmp/launch-ad/assets/`.
 
 ## Pending Work
 
@@ -153,8 +164,10 @@ and nothing to install — double-clicking it works.
 - Dependencies installed from `package.json` (no lockfile existed before this build;
   `package-lock.json` is now present and should be kept).
 - Dev server running on `0.0.0.0:3000` with logs at `/tmp/next-dev.log`.
-- `tmp/` holds the screenshot script, the mirror transform script, the image venv, and
-  rejected material; it is gitignored. Latest screenshots: `tmp/shots/v2-light.png`,
+- `tmp/` holds the screenshot script, the mirror transform script, the image venv,
+  `launch-ad/` (the motion-graphics ad and its venv), and rejected material; it is gitignored
+  except `tmp/launch-ad/launch-ad.mp4` and `tmp/launch-ad/poster.png`, which `.gitignore`
+  re-includes (the `tmp/*` → `!tmp/launch-ad/` → `tmp/launch-ad/*` → `!` pair). Latest screenshots: `tmp/shots/v2-light.png`,
   `tmp/shots/v2-dark.png` (standalone HTML), `tmp/shots/app-light.png`,
   `tmp/shots/app-dark.png` (Next app).
 - `public/logo.png` is generated from `brand/logo-original.png`; regenerate from the master,
