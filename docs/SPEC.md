@@ -1,8 +1,10 @@
-# Sally Sells — V1 Prototype Spec
+# Saasly Sells — V1 Prototype Spec
 
 Status: **downstream reference** (superseded as the v1 definition on 2026-12-02).
 
-> The v2 plan (`SallySells_30Day_Plan.html`, mirrored in `docs/PLAN.md`) makes the first milestone an audio-capture proof: both sides of a real call reach the laptop, speakers can be labelled, and one useful suggestion can be returned with measurable latency. This cockpit spec now describes the downstream app shell, not the first build. Do not build it until the audio go/no-go passes.
+> The v2 plan (`SaaslySells_30Day_Plan.html`, mirrored in `docs/PLAN.md`) makes the first milestone an audio-capture proof: both sides of a real call reach the laptop, speakers can be labelled, and one useful suggestion can be returned with measurable latency. This cockpit spec now describes the downstream app shell, not the first build. Do not build it until the audio go/no-go passes.
+>
+> **2026-12-03:** the first build is the Audio Lab in `v1/`, not this cockpit. It uses the provider-agnostic boundary (`v1/lib/transcription/`, `/api/transcribe`): Parakeet TDT via OpenWhispr in development and MAI Transcribe 2 in production (stub). Browser speech is a fallback. The browser-only transcription section below describes the downstream cockpit, not the Audio Lab.
 
 ## Assumptions (correct these before build)
 
@@ -21,7 +23,7 @@ A local-first web app that sits beside a live cold call and helps in the moment.
 
 It is built for one person — the founder — to use on real calls and record himself using it. No login, no database, no billing, no landing page.
 
-**One sentence:** Sally listens to the call and tells you what to say next while there is still time to say it.
+**One sentence:** Saasly listens to the call and tells you what to say next while there is still time to say it.
 
 ## 2. Why the prototype comes first
 
@@ -75,9 +77,13 @@ If that loop works on a real call, v1 is done. Everything else is later.
 
 Default microphone. For a real call, put the phone on speaker near the laptop, or route call audio into the default input with a loopback device. v1 does not select devices; it uses whatever the OS default input is. Device pickers are a later feature, and the recording only needs one working path.
 
-The app does not record or upload audio. Speech recognition is provided by the browser (Chrome/Edge), which sends audio to its speech service. The call sheet footer says: **"Speech recognition runs in your browser. Sally doesn't store call audio."**
+The app does not record or upload audio. Speech recognition is provided by the browser (Chrome/Edge), which sends audio to its speech service. The call sheet footer says: **"Speech recognition runs in your browser. Saasly doesn't store call audio."**
+
+> **Audio Lab exception (2026-12-03):** it records a local in-memory copy and sends five-second chunks to the transcription boundary; it does not store call audio. The default-input and browser-speech description below applies to the downstream cockpit.
 
 ### 5.2 Transcription
+
+> **Audio Lab note (2026-12-03):** the Audio Lab does not use this browser-only path by default. It sends five-second per-channel chunks to the transcription boundary; the browser path is the fallback when the local provider is unavailable.
 
 `webkitSpeechRecognition`, continuous, interim results, `en-US`.
 
@@ -127,7 +133,7 @@ Built from facts, not a model:
 
 ### 5.5 Storage
 
-`localStorage`, key `sally.calls.v1`: an array of calls. No audio. No data beyond what he typed. "Clear all calls" on the call list. No export in v1.
+`localStorage`, key `saasly.calls.v1`: an array of calls. No audio. No data beyond what he typed. "Clear all calls" on the call list. No export in v1.
 
 ## 6. Screens
 
@@ -135,7 +141,7 @@ Built from facts, not a model:
 
 ```
 ┌────────────────────────────────────────────────────────────┐
-│ Sally Sells                                     Calls (3)  │
+│ Saasly Sells                                     Calls (3)  │
 ├────────────────────────────────────────────────────────────┤
 │ NEW CALL                                                   │
 │ Who are you calling?                                       │
@@ -151,7 +157,7 @@ Built from facts, not a model:
 │ Goal for this call:  (•) Book a 20-min audit  ( ) Callback │
 │                                                            │
 │ YOUR OPENING LINE                           [Another take] │
-│ "Dana — Sam from Sally Sells. I'll be quick: you just..."  │
+│ "Dana — Sam from Saasly Sells. I'll be quick: you just..."  │
 │                                                            │
 │ QUESTIONS YOU'LL ASK                                       │
 │ 1. How are you handling intake today?                      │
@@ -159,7 +165,7 @@ Built from facts, not a model:
 │ 3. Who else feels that?                                    │
 │                                                            │
 │ [ Start call → ]                                           │
-│ Speech recognition runs in your browser. Sally doesn't     │
+│ Speech recognition runs in your browser. Saasly doesn't     │
 │ store call audio.                          v0.1 · rules    │
 └────────────────────────────────────────────────────────────┘
 ```
@@ -176,7 +182,7 @@ Fixed height, no page scroll.
 ├───────────────────────────────────┬──────────────────────────┤
 │ TRANSCRIPT                        │ NEXT BEST LINE           │
 │                                   │ ┌──────────────────────┐ │
-│ 00:04  Dana? Sam from Sally...    │ │ "Totally fair — I'm  │ │
+│ 00:04  Dana? Sam from Saasly...    │ │ "Totally fair — I'm  │ │
 │ 00:09  Sorry, who is this?        │ │ not asking you to    │ │
 │ 00:12  Sam. I work with 3PLs...   │ │ replace it. Where    │ │
 │ 00:19  We already have a system.  │ │ does it still drop   │ │
@@ -261,7 +267,7 @@ One theme: black cockpit. The product is used in focus, and dark reads better in
 
 ## 8. Copy deck
 
-- App name: **Sally Sells**
+- App name: **Saasly Sells**
 - Setup title: **New call**
 - Start: **Start call**
 - Status: **Listening** / **Paused** / **Mic blocked**
@@ -271,7 +277,7 @@ One theme: black cockpit. The product is used in focus, and dark reads better in
 - End: **End call**
 - Debrief: **Call ended**
 - Empty calls: **No calls yet. Your first one will show up here.**
-- Privacy: **Speech recognition runs in your browser. Sally doesn't store call audio.**
+- Privacy: **Speech recognition runs in your browser. Saasly doesn't store call audio.**
 - Footer: **v0.1 — rules-based cues.**
 
 Voice: plain, first person, no exclamation marks, no "supercharge", no "AI-powered".

@@ -1,8 +1,8 @@
-# SallySells — Product Brief
+# SaaslySells — Product Brief
 
 ## 1. Product Overview
 
-**SallySells** is an AI-powered, real-time cold-calling copilot designed to help freelancers, beginners, salespeople, small-business owners, and agencies make sales calls with more confidence.
+**SaaslySells** is an AI-powered, real-time cold-calling copilot designed to help freelancers, beginners, salespeople, small-business owners, and agencies make sales calls with more confidence.
 
 It listens to a live sales conversation and provides short, relevant suggestions on the user's laptop—helping them respond to objections, avoid awkward silence, ask better questions, and keep the conversation moving.
 
@@ -18,7 +18,7 @@ Cold calling is difficult, especially for inexperienced callers. Common pain poi
 - Losing track of the conversation or forgetting what to ask.
 - Difficulty learning sales skills while actively making calls.
 
-Existing scripts can be rigid and hard to use in a dynamic conversation. SallySells aims to offer context-aware support instead of forcing callers to follow a script.
+Existing scripts can be rigid and hard to use in a dynamic conversation. SaaslySells aims to offer context-aware support instead of forcing callers to follow a script.
 
 ## 3. Target Users
 
@@ -36,7 +36,7 @@ Existing scripts can be rigid and hard to use in a dynamic conversation. SallySe
 
 1. The user prepares a prospect/lead and their goal for the call.
 2. The user connects their phone audio to their laptop (USB-C, Bluetooth, or another supported audio route).
-3. SallySells captures the call audio, with the user's appropriate consent and compliance with applicable recording/transcription laws.
+3. SaaslySells captures the call audio, with the user's appropriate consent and compliance with applicable recording/transcription laws.
 4. Speech recognition converts the conversation into text.
 5. The AI uses the conversation context and the user's offer/lead information to suggest concise, relevant responses.
 6. Suggestions appear live on the laptop so the user can quickly adapt and speak naturally.
@@ -84,13 +84,13 @@ Allow the user to provide information that helps the AI respond accurately:
 - **First:** Web/desktop experience, optimized for use on a laptop during calls.
 - **Later:** Mobile app, if validated demand and technical constraints justify it.
 
-The central workflow is phone-to-laptop audio: the user speaks and listens through their phone while SallySells processes the conversation and displays assistance on their laptop. USB-C and Bluetooth are potential connection methods; actual compatibility needs testing across devices.
+The central workflow is phone-to-laptop audio: the user speaks and listens through their phone while SaaslySells processes the conversation and displays assistance on their laptop. USB-C and Bluetooth are potential connection methods; actual compatibility needs testing across devices.
 
 ## 7. AI & Technical Direction
 
 Potential architecture and tools:
 
-- **Speech-to-text (ASR):** Whisper or another low-latency speech recognition service/model.
+- **Speech-to-text (ASR):** MAI Transcribe 2 in production; Parakeet TDT locally during development via OpenWhispr. Keep the ASR boundary provider-agnostic.
 - **AI response generation:** Models accessed through OpenRouter, including Claude or other suitable models. Freebuff may be used for experimentation or development, subject to availability and reliability.
 - **Application:** Web-first frontend.
 - **Data:** SQLite for an early local-first prototype; consider a hosted database such as Supabase if/when multi-user accounts, syncing, and production needs justify it.
@@ -192,7 +192,7 @@ Unless customer validation makes them essential, avoid initially building:
 
 ## One-Sentence Positioning
 
-**SallySells is a real-time AI cold-calling copilot that listens to your conversation and helps you know what to say next—so you can make calls with more confidence.**
+**SaaslySells is a real-time AI cold-calling copilot that listens to your conversation and helps you know what to say next—so you can make calls with more confidence.**
 
 ## Status
 

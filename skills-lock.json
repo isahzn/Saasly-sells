@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "ui-ux-pro-max": {
+      "commit": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f",
+      "computedHash": "b4f1a766c13496140a75cae913925c22398f393cf068de5aba80c30f526ae327",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    },
+    "unslop-ui": {
+      "commit": "78cf65d311da128c7f0a9ea25f62731056834251",
+      "computedHash": "bca7d731d5dda09a73724c8dd65e4826f14686d28a5a981f61a938fc78ae5b97",
+      "skillPath": "skills/unslop-ui/SKILL.md",
+      "source": "felipebasurto/unslop-ui",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

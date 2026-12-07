@@ -1,6 +1,6 @@
-# Sally Sells — Build & Launch Playbook
+# Saasly Sells — Build & Launch Playbook
 
-Status: v2, 02 Dec 2026. Execution checklist for `SallySells_30Day_Plan.html` (Markdown mirror: `docs/PLAN.md`). If this file and the HTML disagree, the HTML wins.
+Status: v2, 02 Dec 2026. Execution checklist for `SaaslySells_30Day_Plan.html` (Markdown mirror: `docs/PLAN.md`). If this file and the HTML disagree, the HTML wins.
 
 ## Order of work
 
@@ -9,10 +9,21 @@ Status: v2, 02 Dec 2026. Execution checklist for `SallySells_30Day_Plan.html` (M
 3. **Stability.** Twenty short scenarios, failure fixes, clear recording status, and a manual stop.
 4. **Five testers.** Real workflows, observed onboarding, explicit permission for any recording or quote.
 5. **Ten users.** Five more testers, willingness-to-pay test, cost check, referral loop.
-6. **Landing page + waitlist.** Only after the prototype and testers exist.
+6. **Presence, then landing page.** Day 0 buys one cheap site plan with a free first-year domain and a mailbox, and puts up a one-page placeholder. The real landing page, written from what worked on calls, replaces it only after the prototype and testers exist.
 7. **Marketing engine.** `docs/PLAN.md` and `docs/MARKETING.md` — demos, build logs, shorts, reports, waitlist push.
 
 Why this order: the product's only proof is a working core loop on real calls. A landing page with no product has to invent proof, and a video with no page has nowhere to convert. Content is capped at 4–5 hours per week until the prototype works.
+
+## Step 0 — Presence (Day 0, one hour)
+
+- Buy one cheap site plan that includes a domain free for the first year, a mailbox, and hosting. Confirm the year-two renewal price and that the nameservers can be moved before paying.
+- Create the mailbox and use it for every tester email, consent request, and written release. One address, not a personal inbox.
+- Publish a single placeholder page: logo, one sentence, one contact link. No pricing, no demo, no waitlist, no invented proof.
+- Stop. The placeholder stays until the prototype works.
+
+**Done:** a live domain, a working address, and a one-page placeholder. No further site work until Phase 5.
+
+**Status (2026-12-03):** the Audio Lab UI is built in `v1/`; the real device and routing test is still pending.
 
 ## Phase 0 — Audio-capture proof (Days 1–5)
 
@@ -50,7 +61,8 @@ If both sides and speaker separation are not solved by day 10, stop adding featu
 - Keep conversation context and show the latest transcript in a simple panel.
 - Generate one useful next question, objection response, or clarification prompt.
 - Measure end-to-end latency, transcription errors, speaker-label accuracy, and suggestion usefulness.
-- Choose the ASR/LLM provider here; keep keys server-side, document the env vars, and add a provider-agnostic boundary so the model can change.
+- ASR is chosen: MAI Transcribe 2 in production, Parakeet TDT locally via OpenWhispr for development. Keep keys server-side and the transcription boundary provider-agnostic. The Audio Lab's local Parakeet path is the development bridge to that boundary; browser speech is only a fallback.
+- Choose the LLM provider here; keep keys server-side, document the env vars, and add a provider-agnostic boundary so the model can change.
 - Do not add accounts, billing, CRM, team features, or a polished dashboard.
 
 **Done:** end-to-end prototype works on the test setup and the latency number is written down.
@@ -69,10 +81,10 @@ If both sides and speaker separation are not solved by day 10, stop adding featu
 
 - Contact consultants, small agencies, and SaaS/vibe coders selling websites or automations.
 - Show the working prototype, explain limitations, recruit five testers for real workflows.
-- Observe onboarding and use. Ask where Sally interrupted, misunderstood, or helped.
+- Observe onboarding and use. Ask where Saasly interrupted, misunderstood, or helped.
 - Collect explicit permission separately for any recording, quote, or public case study.
 
-**Done:** five testers actively trying Sally.
+**Done:** five testers actively trying Saasly.
 
 ## Phase 4 — Ten users (Days 24–30)
 
@@ -92,7 +104,7 @@ If both sides and speaker separation are not solved by day 10, stop adding featu
 - Alternating light/dark sections; black and white carry; green accent at 15% or less.
 - The logo is the only brand asset. A cockpit still may be used only if it is real and consented.
 - Waitlist form: label, validation, loading, success, error, duplicate handling. Key stays server-side; honeypot and rate limit.
-- Deploy, connect the domain, verify HTTPS and the OG preview, record the live URL in `HANDOFF.md`.
+- Deploy to the domain bought on Day 0, verify HTTPS and the OG preview, record the live URL in `HANDOFF.md`.
 
 ## Verification
 

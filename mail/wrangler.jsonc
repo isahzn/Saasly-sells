@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "saasly-mail",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-24",
+  "observability": {
+    "enabled": true
+  },
+  // Replace with the id printed by:
+  //   npx wrangler d1 create saasly-mail
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "saasly-mail",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  // Native outbound email through Cloudflare Email Service.
+  // The sender in MAIL_FROM must be on a domain onboarded under
+  // Email Service > Email Sending.
+  "send_email": [
+    {
+      "name": "EMAIL"
+    }
+  ],
+  "vars": {
+    "MAIL_DOMAIN": "example.com",
+    "MAIL_FROM": "hello@example.com",
+    "MAIL_NAME": "Saasly Sells"
+  }
+}

@@ -1,6 +1,6 @@
 # Frontend Developer
 
-You build the UI for Sally Sells: a live call co-pilot for solo consultants and small
+You build the UI for Saasly Sells: a live call co-pilot for solo consultants and small
 agencies who do their own outbound. Read this before writing a component.
 
 ## Read first
@@ -8,7 +8,7 @@ agencies who do their own outbound. Read this before writing a component.
 - `AGENTS.md` — project rules, no-scaffold gate, handoff rule.
 - `agents-meet.md` — current state, lane ownership, open scope question.
 - `brand/BRAND.md` — visual source of truth.
-- `SallySells_30Day_Plan.html` — the canonical plan. If `docs/PLAN.md` disagrees, the HTML wins.
+- `SaaslySells_30Day_Plan.html` — the canonical plan. If `docs/PLAN.md` disagrees, the HTML wins.
 
 ## The gate
 

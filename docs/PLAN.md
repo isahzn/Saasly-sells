@@ -1,14 +1,14 @@
-# Sally Sells — The Proof Plan (v2)
+# Saasly Sells — The Proof Plan (v2)
 
 Status: draft v2, 02 Dec 2026.
 
-Canonical source: `SallySells_30Day_Plan.html` (open it in a browser). This file mirrors that plan for agents and plain-text search. If the two disagree, **the HTML wins** and this file gets updated to match it.
+Canonical source: `SaaslySells_30Day_Plan.html` (open it in a browser). This file mirrors that plan for agents and plain-text search. If the two disagree, **the HTML wins** and this file gets updated to match it.
 
 ## One-line strategy
 
 Build a working call-capture prototype, then let real product tests become the evidence and content.
 
-One product test can feed the build log, product improvements, and audience growth. Building and testing Sally comes first; content is secondary.
+One product test can feed the build log, product improvements, and audience growth. Building and testing Saasly comes first; content is secondary.
 
 ## Who it is for
 
@@ -20,7 +20,7 @@ The recurring pain to validate: handling objections, asking better discovery que
 
 FeedbackPanda reached roughly $55k MRR, 5,000+ customers, no employees, and sold about two years after launch. Almost none of that came from advertising. It came from being hyper-specific, selling where the pain was already being discussed, and pricing low enough that saying no was harder than saying yes.
 
-Sally Sells can reuse the shape of that, but copying it line for line would fail: FeedbackPanda launched with a product that worked on day one inside one Facebook group full of people with the same job title. Sally has neither. Keep the engine and rewrite the two moves that do not hold.
+Saasly Sells can reuse the shape of that, but copying it line for line would fail: FeedbackPanda launched with a product that worked on day one inside one Facebook group full of people with the same job title. Saasly has neither. Keep the engine and rewrite the two moves that do not hold.
 
 ### Keep — five moves, unchanged
 
@@ -32,12 +32,12 @@ Sally Sells can reuse the shape of that, but copying it line for line would fail
 
 ### Change — two moves
 
-1. **They shipped something usable on day one.** Sally is not ready yet, so the first milestone is a technical prototype that delivers the core value. Do not replace it with a human assistant or manual teardown.
+1. **They shipped something usable on day one.** Saasly is not ready yet, so the first milestone is a technical prototype that delivers the core value. Do not replace it with a human assistant or manual teardown.
 2. **The founders lived inside the niche.** You do not need to make yourself the public face. Use product demonstrations, screen recordings, build logs, and genuine user feedback. A mask or avatar can protect your identity; it does not replace consent or honest disclosure.
 
 ## 2. The adaptation
 
-| FeedbackPanda move | Why it worked | Sally Sells version | Change |
+| FeedbackPanda move | Why it worked | Saasly Sells version | Change |
 | --- | --- | --- | --- |
 | Founded from inside the niche | Native language, native credibility, direct access to the buyer | Let the product, anonymized demos, screen recordings, build logs, and genuine user feedback carry the story | Reframe |
 | One narrow buyer | Copy, objections, and referrals all pointed at the same person | Solo consultants and small agencies, especially SaaS builders and vibe coders selling websites, automations, and implementation services | Keep |
@@ -49,19 +49,19 @@ Sally Sells can reuse the shape of that, but copying it line for line would fail
 
 ## 3. Proof engine
 
-A working prototype and observed use by real target customers are the first evidence. Your own cold-call recordings can support content, but they do not prove that Sally improves customer outcomes.
+A working prototype and observed use by real target customers are the first evidence. Your own cold-call recordings can support content, but they do not prove that Saasly improves customer outcomes.
 
 ### Proof ladder
 
 - **Level 0 — "I recorded a cold call."** Interesting, not persuasive. Earns attention and nothing else. Days 1–14, cost zero.
-- **Level 1 — A real prototype session, timestamped.** The moment the call started dying, the exact line Sally surfaced, and what the prospect said next. Days 15–30, cost one edit.
-- **Level 2 — Prototype sessions with and without Sally, where practical.** Publish the method, usability findings, latency, speaker-label accuracy, suggestion usefulness, and failures. After the first 10 testers, cost one report.
+- **Level 1 — A real prototype session, timestamped.** The moment the call started dying, the exact line Saasly surfaced, and what the prospect said next. Days 15–30, cost one edit.
+- **Level 2 — Prototype sessions with and without Saasly, where practical.** Publish the method, usability findings, latency, speaker-label accuracy, suggestion usefulness, and failures. After the first 10 testers, cost one report.
 - **Level 3 — A stranger's call, recorded with permission.** Someone else's voice, pipeline, and result. Only after the user chooses to participate in a case study. Days 46–70, cost consent plus edit.
 - **Level 4 — 10 beta users, aggregate delta and retention.** Booked-meeting rate across the cohort, week-4 retention, and what they stopped using. Do not claim it before you have it. Days 61–90, cost onboarding.
 
 ### Measurement sheet — one row per call
 
-| Metric | How you measure it | Baseline (no help) | Treatment (with Sally) |
+| Metric | How you measure it | Baseline (no help) | Treatment (with Saasly) |
 | --- | --- | --- | --- |
 | Dials → live conversations | Answered calls ÷ dials | — | — |
 | Seconds to first question | Timestamp from "hello" to your first real question | — | — |
@@ -113,7 +113,7 @@ Ask, get an audible yes, and keep the yes on the recording. If they hesitate, st
 
 ## 5. Technical prototype first
 
-No human-in-the-ear workaround. The prototype must prove that Sally can capture the right audio, identify who is speaking, and return useful suggestions quickly enough to matter.
+No human-in-the-ear workaround. The prototype must prove that Saasly can capture the right audio, identify who is speaking, and return useful suggestions quickly enough to matter.
 
 ### Path A — phone connected to laptop (first)
 
@@ -126,7 +126,7 @@ Investigate a mobile website that lets the user select a contact and place a VoI
 ### Speaker ID — test early
 
 - Best case: capture caller and remote party on separate channels, then label them by channel.
-- If Sally receives one mixed stream, use voice activity detection and speaker diarization. Expect errors with interruptions, speakerphone echo, Bluetooth routing, and similar voices.
+- If Saasly receives one mixed stream, use voice activity detection and speaker diarization. Expect errors with interruptions, speakerphone echo, Bluetooth routing, and similar voices.
 - Never assume the model identifies speakers correctly without testing.
 
 ### Minimum proof of feasibility
@@ -147,11 +147,11 @@ If the prototype cannot reliably capture both sides of a call and distinguish sp
 
 | Asset | Length and shape | Content | Where |
 | --- | --- | --- | --- |
-| The Call (flagship) | 8–15 min, screen + audio + captions | The full recording, redacted, with Sally suggestions timestamped. Cold open on the worst four seconds. End with the score for that call. | YouTube, then LinkedIn natively |
+| The Call (flagship) | 8–15 min, screen + audio + captions | The full recording, redacted, with Saasly suggestions timestamped. Cold open on the worst four seconds. End with the score for that call. | YouTube, then LinkedIn natively |
 | The Freeze | 45–75 s vertical | The exact moment you went silent and the line that unstuck it. No intro, no logo sting. | Shorts, Reels, TikTok |
 | The Objection | 40–60 s vertical | "They said X. Here's the next sentence." One objection per clip, from a real call. | Shorts, LinkedIn |
 | The Teardown | 3–5 min | A user-submitted call only with explicit permission to process and publish it; otherwise use a clearly labelled synthetic/demo scenario. | YouTube, LinkedIn carousel |
-| The Build Log | 2–4 min | What Sally got wrong this week, what changed, what broke. | YouTube, X |
+| The Build Log | 2–4 min | What Saasly got wrong this week, what changed, what broke. | YouTube, X |
 | The Report | Long-form + PDF | Every 30 days: the sheet, the deltas, the failures. The asset that gets cited. | Blog, email list, LinkedIn |
 
 ### Production rules
@@ -172,10 +172,10 @@ If the prototype cannot reliably capture both sides of a call and distinguish sp
 
 ### Hook bank
 
-1. "Sally misunderstood who was speaking. Here is how I tested the fix."
+1. "Saasly misunderstood who was speaking. Here is how I tested the fix."
 2. "This opener lost the call in eight seconds. I ran it 10 more times."
 3. "They said 'we already have a solution.' I said the wrong thing. Then the right one."
-4. "I tested Sally on a real sales-call workflow. Here is what broke."
+4. "I tested Saasly on a real sales-call workflow. Here is what broke."
 5. "The real reason founders lose cold calls isn't the script. It's second four."
 6. "I built an AI to save me on calls. It got the first three wrong."
 7. "Someone sent me their call. It had the same problem mine did."
@@ -184,6 +184,15 @@ If the prototype cannot reliably capture both sides of a call and distinguish sp
 ## 7. 30-day roadmap
 
 This is an aggressive execution target, not a guarantee. The first 10 users should be recruited as testers before the product is polished. Aim for 10 active testers by day 30; convert the users who get repeated value to the $15/month Starter plan.
+
+### Day 0 — Presence
+
+- Buy one cheap site plan that includes a domain free for the first year, a mailbox, and hosting.
+- Use that mailbox for every tester email, consent request, and written release. One address, not a personal inbox.
+- Put up a single placeholder page: logo, one sentence, one way to reach you. No pricing, no invented proof, no waitlist yet.
+- Before paying, check the year-two renewal price and confirm the nameservers can be moved later.
+
+**Artifact:** a live domain, a working address, and a one-page placeholder.
 
 ### Days 1–5 — De-risk audio
 
@@ -197,6 +206,7 @@ This is an aggressive execution target, not a guarantee. The first 10 users shou
 ### Days 6–12 — Core AI loop
 
 - Implement live transcription and speaker labels.
+- ASR: MAI Transcribe 2 in production; Parakeet TDT locally during development via OpenWhispr. Keep the boundary provider-agnostic.
 - Keep conversation context and show the latest transcript in a simple panel.
 - Generate one useful next question, objection response, or clarification prompt.
 - Measure latency, transcription errors, speaker-label accuracy, and suggestion usefulness.
@@ -216,10 +226,10 @@ This is an aggressive execution target, not a guarantee. The first 10 users shou
 
 - Contact consultants, small agencies, and SaaS/vibe coders who sell websites or automations.
 - Show the working prototype, explain limitations, and recruit five testers for real workflows.
-- Observe onboarding and actual use. Ask where Sally interrupted, misunderstood, or helped.
+- Observe onboarding and actual use. Ask where Saasly interrupted, misunderstood, or helped.
 - Collect explicit permission separately for any recording, quote, or public case study.
 
-**Artifact:** five testers actively trying Sally.
+**Artifact:** five testers actively trying Saasly.
 
 ### Days 24–30 — Reach ten
 
@@ -268,13 +278,14 @@ Targets, not promises. The priority is a working core loop and 10 real early use
 - A "waitlist" of people who never replied to the confirmation email.
 - A demo recorded against a friend's phone number and labelled as a real prospect.
 - Any metric you would not put on screen next to the raw recording.
-- Family or friend praise presented as independent customer reviews. A relative may give a genuine testimonial only after actually using Sally, with the relationship clearly disclosed.
+- Family or friend praise presented as independent customer reviews. A relative may give a genuine testimonial only after actually using Saasly, with the relationship clearly disclosed.
 
 ## 10. Blocking decisions
 
 1. **Which buyer.** Start with consultants and small agencies, especially SaaS builders and vibe coders selling websites and automations. Narrow further based on actual calls and repeated pain.
 2. **Which audio path first.** Prototype phone-to-laptop audio over USB/Bluetooth first. Research a phone-only VoIP web experience as a second path, not a parallel full build.
 3. **How public.** You do not need to show your face. Use screen recordings, product demos, voiceover if comfortable, and a mask/avatar if you choose. Publish real call audio only with separate permission from everyone involved.
+4. **Where the site and email live.** One cheap hosting plan with a free first-year domain and a mailbox. Not a self-hosted mail server; the Cloudflare Workers mailbox in `mail/` is shelved as of 2026-12-02.
 
 The immediate next move is to build a tiny audio-capture test and prove both sides of a call can reach the laptop. Do not spend the first week polishing the website, logo, or content system.
 
@@ -285,5 +296,6 @@ This v2 plan supersedes the earlier "recordable cockpit first" definition of v1.
 - `docs/SPEC.md` now describes the downstream cockpit shell, not the first build. Do not build it until the audio go/no-go passes.
 - `docs/PLAYBOOK.md` is the execution checklist for this 30-day plan.
 - `docs/MARKETING.md` covers acquisition after the prototype and first tester cohort. It is not the first 30 days.
+- `mail/` is a shelved Cloudflare Workers mail server (2026-12-02). The website plan bundles the domain and mailbox, so it is not deployed or maintained.
 - `brand/BRAND.md` remains the brand source of truth.
 - `HANDOFF.md` records the current state and next actions.

@@ -1,10 +1,10 @@
-# Sally Sells — Brand Reference
+# Saasly Sells — Brand Reference
 
 Salvaged from the motion package. Motion references, audio, and style-bible material were discarded; this file is the brand source of truth.
 
 ## Product
 
-**Sally Sells** — an AI co-pilot for cold calling.
+**Saasly Sells** — an AI co-pilot for cold calling.
 
 ## Logo
 

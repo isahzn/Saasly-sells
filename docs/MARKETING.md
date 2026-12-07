@@ -1,6 +1,6 @@
-# Sally Sells — Marketing Plan (Waitlist Stage)
+# Saasly Sells — Marketing Plan (Waitlist Stage)
 
-Status: later-phase plan (synced 2026-12-02). This file covers acquisition **after** the first 30-day product sprint. The build, proof engine, consent rules, and video engine live in `SallySells_30Day_Plan.html` and its mirror `docs/PLAN.md`; this file stays focused on channels, offer, and cadence.
+Status: later-phase plan (synced 2026-12-02). This file covers acquisition **after** the first 30-day product sprint. The build, proof engine, consent rules, and video engine live in `SaaslySells_30Day_Plan.html` and its mirror `docs/PLAN.md`; this file stays focused on channels, offer, and cadence.
 
 **Sequencing note (2026-12-02):** the first 30 days are product-first: audio-capture proof, core AI loop, stability, five testers, then a target of 10 early users. No landing page or waitlist until that prototype works. The 90-day acquisition clock below starts when the page is live. Until then, only the research steps run: the prospect list, customer conversations, and consent templates.
 
@@ -8,7 +8,7 @@ Status: later-phase plan (synced 2026-12-02). This file covers acquisition **aft
 
 ## 1. Stage and goal
 
-Sally Sells is pre-build. The only conversion goal for the public page is a qualified waitlist signup from a solo founder or small-business owner who does their own cold calling.
+Saasly Sells is pre-build. The only conversion goal for the public page is a qualified waitlist signup from a solo founder or small-business owner who does their own cold calling.
 
 Primary goal for the first 90 days:
 
@@ -23,17 +23,17 @@ These are hypotheses, not promises. Adjust them after the first 30 days of real 
 
 **Category:** live cold-call co-pilot.
 
-**One-liner:** Sally listens while you take the call and surfaces the next question, objection response, or close before silence kills the moment.
+**One-liner:** Saasly listens while you take the call and surfaces the next question, objection response, or close before silence kills the moment.
 
 **Working headline:** Your live co-pilot for cold calls.
 
-**Working subhead:** Stop freezing after "hello." Sally is in the call with you, not reviewing it afterward.
+**Working subhead:** Stop freezing after "hello." Saasly is in the call with you, not reviewing it afterward.
 
 **Positioning contrast:**
 
 - Conversation intelligence tools tell you what went wrong after the call.
 - Practice tools help you rehearse before the call.
-- Sally is meant to help while the call is happening.
+- Saasly is meant to help while the call is happening.
 
 Confirm the exact product mechanics before publishing any of this. The plan uses the chosen positioning from the interview, not verified product behavior.
 
@@ -82,7 +82,7 @@ Proposed:
 
 - Early access before public launch.
 - Founding-member pricing locked for the first cohort.
-- Direct input into what Sally learns to handle.
+- Direct input into what Saasly learns to handle.
 - A short founder interview for people who want to shape the product.
 
 Do not promise a launch date, a price, or a feature set that is not decided.
@@ -179,7 +179,7 @@ Where the buyer already talks about the problem:
 Rules:
 
 - Answer 2–3 questions per day before posting any link.
-- Disclose that you are building Sally Sells.
+- Disclose that you are building Saasly Sells.
 - Ask moderators before promoting.
 - Never drop a link in a cold comment.
 - Turn the best answers into posts and landing page copy.
@@ -229,7 +229,7 @@ Start with three cornerstone pages:
 
 Later:
 
-- Comparison pages: "Sally Sells vs. post-call conversation intelligence."
+- Comparison pages: "Saasly Sells vs. post-call conversation intelligence."
 - "Cold call co-pilot" category page.
 - Glossary pages for objections and sales terms.
 
@@ -254,7 +254,7 @@ Then test small:
 
 ## 8. Content plan and lead magnet
 
-Execution detail for the proof engine, the video series, and the six-assets-per-session pipeline is in `docs/PLAN.md` and `SallySells_30Day_Plan.html`.
+Execution detail for the proof engine, the video series, and the six-assets-per-session pipeline is in `docs/PLAN.md` and `SaaslySells_30Day_Plan.html`.
 
 ### Pillars and cadence
 
@@ -385,10 +385,10 @@ Each moment gets one CTA, one primary metric, and a follow-up email.
 
 ## 15. Decisions needed
 
-- What exactly does Sally do during a call: listen, transcribe, suggest replies, or all three?
+- What exactly does Saasly do during a call: listen, transcribe, suggest replies, or all three?
 - Is it a desktop app, mobile app, browser extension, or dialer integration?
 - What is the waitlist offer: free beta, founding-member pricing, or both?
-- What is the domain and wordmark: "Sally Sells" or "SallySells"?
+- What is the domain and wordmark: "Saasly Sells" or "SaaslySells"?
 - Does the founder already have an audience? How large?
 - What is the realistic weekly time budget?
 - What is the beta timeline and capacity?
