@@ -1,5 +1,11 @@
-tmp/
+tmp/*
+!tmp/launch-ad/
+tmp/launch-ad/*
+!tmp/launch-ad/launch-ad.mp4
+!tmp/launch-ad/poster.png
 node_modules/
+.next/
+out/
 .env
 .env.*
 !.env.example
@@ -7,7 +13,5 @@ node_modules/
 .dev.vars.*
 !.dev.vars.example
 .wrangler/
-.next/
-out/
 *.tsbuildinfo
 preview-*.png
