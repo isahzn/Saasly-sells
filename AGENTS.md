@@ -53,7 +53,7 @@ Do not deploy it; the project's email comes from the hosting plan.
 - Recording workspace (2026-12-03): setup is one console with a readiness bar; live is transcript-first with a signal/notes/speaker rail; the report leads with its verdict. Do not invent AI suggestions to fill the rail; the cue panel waits for the real loop.
 - Assets: logo only. Do not invent testimonials, logos, metrics, or screenshots.
 - Marketing: organic-first; no ads until 100 signups and a page that converts organically.
-- Brand: renamed to Saasly Sells on 2026-12-02. The local folder is `Saasly Sells`; the GitHub repo and `origin` URL still use the old slug until the user renames them.
+- Brand: renamed to Saasly Sells on 2026-12-02. The local folder is `Saasly Sells`; the GitHub repo and `origin` were renamed to `Saasly-sells` on 2026-12-07.
 - Website and email: one cheap hosting plan bought up front, with a domain free for the first year and a mailbox included. Use that address for testers, consent, and releases. The Cloudflare Workers mailbox in `mail/` is shelved as of 2026-12-02: not deployed, not maintained, kept only as reference.
 - Git: local repo on `main`, `origin` connected to the GitHub repo. Do not commit or push without asking.
 

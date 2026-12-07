@@ -3,10 +3,10 @@
 ## Session Metadata
 
 - Created: 2026-11-29
-- Last updated: 2026-12-03
+- Last updated: 2026-12-07
 - Project: `C:/Users/Dell/OneDrive/Pictures/Desktop/Saasly Sells`
-- Branch: `main`. Nothing committed or pushed for this work.
-- Working tree: uncommitted brand rename, shelved `mail/`, and the `v1/` app.
+- Branch: `main` at `22d9845`, pushed to `origin` (`isahzn/Saasly-sells`).
+- Working tree: clean.
 
 ## Current State Summary
 
@@ -27,6 +27,18 @@ The **AI loop is not wired**. No real phone/laptop call has been run, so the Day
 **Layout rule:** all v1 app code lives in `v1/`. The repo root is docs, brand, plan, and reference material. Do not put product code at the root.
 
 **Frontend-only export (2026-12-03):** `tmp/saasly-sells-v1-frontend.zip` packages the app without `app/api/` or the server transcription providers, and `tmp/saasly-sells-v1-frontend.html` is a single-file, sample-data rendering of setup, live, and report. Both are review artifacts, not a change to v1 behavior.
+
+## Published (2026-12-07)
+
+The repo is on GitHub as `isahzn/Saasly-sells`, and `origin` points at it. `main` holds the v1
+Audio Lab, the brand rename, the shelved `mail/` folder, the refreshed plan and docs, the
+project-local skills, and the launch-ad cut in `tmp/launch-ad/`.
+
+The remote still had the earlier root-level call-room prototype and its design notes. It was
+merged and then removed: `v1/` is the product, the root is docs and reference only. The
+superseded prototype's history stays in git.
+
+No app code changed in this step, so every verification result below still stands.
 
 ## What Changed This Session
 
@@ -179,7 +191,8 @@ report                  TestReport.transcription -> screen, JSON, Markdown
 4. **Implement MAI Transcribe 2** behind the existing boundary: contract, credentials, timeout/error mapping, and a status that only reports available when the call works. Do not hard-code a provider in the UI.
 5. **Build the AI loop.** Context, suggestion contract, latency measurement, manual fallback. The live rail has room for a cue panel when that exists; do not fake suggestions before it does.
 6. **Stability pass.** Twenty short scenarios, disconnects, bridge restarts, long calls, manual stop.
-7. **Commit when the user asks.** Nothing is committed or pushed.
+7. **Keep the repo current.** One commit per change, with `HANDOFF.md` and `agents-meet.md`
+   updated in the same pass. Commit and push when the user asks; no AI attribution.
 
 ## Open Questions
 
@@ -187,7 +200,8 @@ report                  TestReport.transcription -> screen, JSON, Markdown
 - What is the MAI Transcribe 2 API contract, pricing, data-retention policy, and credential process?
 - Which LLM provider for suggestions; expected latency and cost?
 - Which hosting plan, domain, and mailbox (Day 0 presence still not done)?
-- Rename the GitHub repo and `origin` from the old `Sally-sells` slug?
+- ~~Rename the GitHub repo and `origin` from the old `Sally-sells` slug?~~ Done 2026-12-07: the
+  repo and `origin` are `Saasly-sells`.
 - Does the consent flow match the jurisdiction and platform rules for the first test call?
 - Does the new recording-workspace direction match the owner's taste, or should the next pass push it further?
 

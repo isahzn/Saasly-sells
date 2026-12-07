@@ -42,16 +42,17 @@ Rules that are not negotiable:
 ## Current State
 
 - **Brand:** Saasly Sells. Renamed on 2026-12-02 in every doc and in the canonical plan
-  filename. The local folder is `Saasly Sells`; the GitHub repo and `origin` still use the
-  old `Sally-sells` slug.
+  filename. The local folder is `Saasly Sells`; the GitHub repo and `origin` became
+  `Saasly-sells` on 2026-12-07.
 - **Phase:** v1 Audio Lab built in `v1/` (2026-12-03). The provider-agnostic transcription
   boundary is wired: Parakeet TDT locally via OpenWhispr in development, MAI Transcribe 2 as a
   production stub. Browser speech is a fallback. The AI loop and the real audio go/no-go are
   still open.
 - **Canonical plan:** `SaaslySells_30Day_Plan.html` (v2, 02 Dec 2026). `docs/PLAN.md` mirrors
   it; if they disagree, the HTML wins.
-- **Repo:** `https://github.com/isahzn/Sally-sells` — branch `main` at `194d447`. The brand
-  rename, `mail/`, and `v1/` are uncommitted; nothing was pushed.
+- **Repo:** `https://github.com/isahzn/Saasly-sells` — branch `main` at `22d9845`, clean and
+  pushed. The v1 Audio Lab, the brand rename, `mail/`, and the launch-ad cut are on the
+  remote; the old root-level call-room prototype is gone.
 - **Mail:** shelved 2026-12-02. `mail/` is a complete but undeployed Cloudflare Worker
   mailbox. The project now buys a cheap hosting plan that bundles a domain and a mailbox, so
   the Worker is reference only.
@@ -305,8 +306,8 @@ AI suggestions.
 5. **Domain, site plan, and mailbox.** Which hosting plan and domain should the project buy?
    It should include a domain free for the first year and a mailbox. Check the year-two
    renewal price before paying. The Cloudflare mail server is shelved.
-6. **GitHub repo name.** Rename `isahzn/Sally-sells` to match Saasly Sells and update `origin`,
-   or keep the old URL?
+6. **GitHub repo name.** Answered 2026-12-07: the repo is `isahzn/Saasly-sells` and `origin`
+   points at it.
 
 ### 2026-12-03 · buffy · exported
 
@@ -323,3 +324,19 @@ in a browser.
 **Need:** the human to open the HTML or unzip the package and confirm both are what they want.
 
 **Next:** the real device audio test remains the product milestone.
+
+### 2026-12-07 · buffy · published
+
+**Did:** Committed the v1 recording workspace, the Saasly Sells brand rename, the shelved `mail/`
+folder, the plan/docs refresh, and the project-local skills, then pushed `main`. The remote still
+carried the earlier root-level call room prototype; merged it in, kept its launch-ad cut under
+`tmp/launch-ad/`, and removed the superseded prototype and its design notes. `origin` now uses the
+renamed repo URL.
+
+**Found:** `main` is at `22d9845`, clean and matching `origin/main`. The repo's product is `v1/`;
+the root is docs, brand, plan, and reference only. Nothing in the app changed, so the audio gate
+and the AI loop stay open.
+
+**Need:** the real phone → laptop call test, and the owner's sign-off on the recording workspace.
+
+**Next:** MAI Transcribe 2 behind the existing boundary, then the AI loop.

@@ -11,5 +11,5 @@ When the user says to change something, update every affected file — code, doc
 Always rewrite `HANDOFF.md` whenever a change is made or planned — before finishing the turn. It must describe the current state, what changed, and what comes next. Never leave a stale handoff.
 
 
-GitHub repo (still under the old name): https://github.com/isahzn/Sally-sells.git
+GitHub repo: https://github.com/isahzn/Saasly-sells.git
 Mail server setup: @mail/README.md
